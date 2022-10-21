@@ -58,7 +58,7 @@ While many peers are comfortable with public sharing of data and use of MIT gith
 ### I worked on my manuscript for the conference hence my attention to details and recall of DSF activities were reduced.
 
 
-#Week 7
+# Week 7
 ## I submitted my abstract for the conference.
 ## I attended Greg's session on R.
 ## I had a challenge with pushing from R to github because of git cofig --global.user "username" code was not running.
