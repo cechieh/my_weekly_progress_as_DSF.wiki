@@ -1,6 +1,6 @@
 # Welcome to the my_weekly_progress_as_DSF wiki!
 
-# Week 1 August 29 to September 3
+# Week 1 
 ## What did you learn this week?
 ### Maliaca's welcome lecture introduced me to open science.
 ### for the first time I used the self assessment tool on open science.
@@ -12,7 +12,7 @@
 ## What will you do next?
 ### I hope document the poor adoption of open science by researchers in my home country. This may be the beginning open science advocacy in the tropics.
 
-#Week 2
+# Week 2
 ## What did you learn this week?
 ### Greg's lecture on introduction to github made me dust my github account.
 ## How did you apply/try to apply what you learned?
@@ -21,7 +21,7 @@
 ## What will you do next?
 ### I hope to routinely use github for my manuscript preparation.
 
-Week 3 
+# Week 3 
 ## What did you learn this week?
 ### This week I learnt the ethics of data from Lydia's presentation on moving from data "wardship" to data sovereignty. The concepts of Helicopter science was entirely new to me.
 
