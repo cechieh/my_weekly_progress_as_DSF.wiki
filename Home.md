@@ -60,7 +60,10 @@ While many peers are comfortable with public sharing of data and use of MIT gith
 
 #Week 7
 ## I submitted my abstract for the conference.
-## The abstract looks like this. I look forward to presenting an open science
+## I attended Greg's session on R.
+## I had a challenge with pushing from R to github because of git cofig --global.user "username" code was not running.
+## I will find a way to trouble shoot on this
+
 
 # Here is my introduction to DSF
 https://github.com/cechieh/DSF/wiki/My-DSF-Introduction
